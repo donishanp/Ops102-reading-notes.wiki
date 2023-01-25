@@ -1,5 +1,5 @@
 # Reading 01
-## China's Spy Chip
+
 *This topic matters because it discus how China was able to compromise hardware of servers that was being sent to major corporations and government. It is important to know the interworkings of a computer and understand how this happened. This is a huge part of Cyper Security Ops.*
 
 <b>What happened?</b>
