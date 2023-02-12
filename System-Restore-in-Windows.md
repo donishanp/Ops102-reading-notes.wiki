@@ -32,4 +32,8 @@ This topic relates because in tech and cybersecurity it is good to know how to r
 * If the system restore made things worst you can undo the system restore as long as you did not complete this in safe mode.
  > To do this you would go back into System Restore in Window and repeat steps 1-6 and then choose **__Undo System Restore__**.
 
+### Things I want to know more about ### 
+
+> I knew system restore was a thing but I never actually thought about using it to fix issues I would have with my computer from time to time, this is a very useful tool, especially it I did something wrong during a configuration or installation.
+
 Reference [How to Use System Restore in Windows](https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131)
